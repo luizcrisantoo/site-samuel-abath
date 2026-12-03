@@ -1,0 +1,9 @@
+/* Paleta azul-ardósia (sem paleta própria pública) */
+:root {
+  --brand: #2c3e5c; --brand-strong: #24334c; --brand-deep: #1b273a; --gold: #e3e9f2; --accent: #8fa6c9; --wine: #0d1420; --wine-deep: #080d15;
+  --bg-1: #f8f9fb; --bg-2: #eef1f6; --bg-3: #dde3ec; --bg-4: #24334c; --bg-5: #1f2b40; --bg-6: #1b273a; --bg-7: #141c2a;
+  --text: #1b2029; --text-muted: #4b5363; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d8dfea; --line: #e1e6ee;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
